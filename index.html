@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Victor Okpe's personal portfolio website showcasing projects, experience, and contact information."
+    />
+    <meta
+      property="og:title"
+      content="Victor Okpe – Full-Stack Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Victor Emeka, a full-stack developer crafting delightful digital experiences."
+    />
+    <meta property="og:image" content="images/Victor.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Victor Okpe| Full-Stack Developer</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=1600&q=80"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="brand-logo">
+          <span class="signature-text">
+            Victor <span class="signature-accent">Okpe</span>
+          </span>
+          <span class="brand-divider">|</span>
+          <span class="brand-tagline">PORTFOLIO</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Toggle dark mode"
+          >
+            <svg
+              class="sun-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+
+            <svg
+              class="moon-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button class="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="hero-eyebrow">
+            Full-Stack Developer · Problem Solver · Mentor
+          </p>
+          <h1>Crafting human-friendly web experiences that scale.</h1>
+          <p class="hero-subtitle">
+            Hi, I’m Victor Emeka — I design and build resilient products for
+            startups and global brands using modern JavaScript, Node.js, and
+            cloud-native tooling.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn">View Featured Work</a>
+            <a href="contact.html" class="btn-secondary">Schedule a Call</a>
+          </div>
+          <div class="hero-stats" role="list">
+            <div class="stat" role="listitem">
+              <span class="stat-value">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-value">28</span>
+              <span class="stat-label">Projects Launched</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat-value">12</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+          <div class="hero-social" aria-label="Primary social links">
+            <a
+              href="https://linkedin.com/in/emkajnr"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/victorbjay"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              >GitHub</a
+            >
+            <a
+              href="https://twitter.com/victorbjay"
+              target="_blank"
+              rel="noopener"
+              aria-label="X / Twitter"
+              >Twitter</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SERVICES ===== -->
+      <section id="services" class="section container">
+        <div class="section-heading">
+          <p class="section-eyebrow">What I Do</p>
+          <h2>
+            From ideation to launch, I collaborate with teams to deliver impact.
+          </h2>
+          <p class="section-subtitle">
+            I partner with founders, designers, and product leaders to transform
+            complex ideas into intuitive, performant interfaces.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card service-card">
+            <h3>Product Engineering</h3>
+            <p>
+              Designing and implementing full-stack solutions with React,
+              Node.js, and TypeScript while keeping accessibility at the center.
+            </p>
+            <ul class="feature-list">
+              <li>Component-driven UI systems</li>
+              <li>API architecture & integrations</li>
+              <li>Performance and SEO tuning</li>
+            </ul>
+          </article>
+          <article class="card service-card">
+            <h3>Technical Leadership</h3>
+            <p>
+              Leading teams, mentoring developers, and advocating for clean
+              processes so ideas ship faster without sacrificing quality.
+            </p>
+            <ul class="feature-list">
+              <li>Agile delivery & sprint planning</li>
+              <li>Code review & governance</li>
+              <!-- <li>Hiring and onboarding support</li> -->
+            </ul>
+          </article>
+          <article class="card service-card">
+            <h3>Cloud & Automation</h3>
+            <p>
+              Deploying scalable infrastructure with AWS, Docker, and CI/CD
+              pipelines to keep products robust and easy to maintain.
+            </p>
+            <ul class="feature-list">
+              <li>Infrastructure as Code</li>
+              <li>Monitoring & alerting</li>
+              <li>DevOps workflow automation</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== TOOL STACK ===== -->
+      <section id="stack" class="section stack-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-eyebrow">Tool Stack</p>
+            <h2>Technologies I reach for every day.</h2>
+          </div>
+          <div class="stack-badges">
+            <span>React</span>
+            <span>Next.js</span>
+            <span>TypeScript</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>GraphQL</span>
+            <span>AWS</span>
+            <span>Docker</span>
+            <!-- <span>Jest</span> -->
+            <!-- <span>Cypress</span> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURED PROJECTS ===== -->
+      <section id="featured" class="section container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Featured Projects</p>
+          <h2>Selected case studies highlighting measurable outcomes.</h2>
+          <p class="section-subtitle">
+            Each engagement pairs thoughtful UX with resilient engineering to
+            deliver business value.
+          </p>
+        </div>
+        <div class="grid projects-grid">
+          <article class="project-card">
+            <img
+              src="images/project0.webp"
+              alt="Dashboard for financial platform"
+              loading="lazy"
+            />
+            <div class="project-content">
+              <h3>Lumos Analytics</h3>
+              <p>
+                Enterprise dashboard for a fintech startup that reduced
+                reporting time by 48% through real-time data visualizations and
+                custom alerts.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>D3.js</span>
+                <span>Node.js</span>
+              </div>
+              <a href="projects.html#lumos" class="btn-secondary"
+                >Read the case study</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <img
+              src="images/project2.webp"
+              alt="Mockup of an e-commerce website"
+              loading="lazy"
+            />
+            <div class="project-content">
+              <h3>Atlas Commerce</h3>
+              <p>
+                Headless commerce platform serving 20k daily shoppers with
+                personalized recommendations and seamless checkout integrations.
+              </p>
+              <div class="project-tags">
+                <span>Next.js</span>
+                <span>GraphQL</span>
+                <span>AWS</span>
+              </div>
+              <a href="projects.html#atlas" class="btn-secondary"
+                >Explore project</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <img
+              src="images/project3.webp"
+              alt="Mobile productivity app interface"
+              loading="lazy"
+            />
+            <div class="project-content">
+              <h3>Flow Manager</h3>
+              <p>
+                Cross-platform productivity app with offline-first architecture
+                and automated task scheduling for distributed teams.
+              </p>
+              <div class="project-tags">
+                <span>React Native</span>
+                <span>SQLite</span>
+                <span>CI/CD</span>
+              </div>
+              <a href="projects.html#flow" class="btn-secondary"
+                >View details</a
+              >
+            </div>
+          </article>
+        </div>
+        <div class="cta-inline">
+          <a href="projects.html" class="btn">Browse all projects</a>
+          <p>
+            Curious about the process?
+            <a href="contact.html">Let’s collaborate</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== EXPERIENCE ===== -->
+      <section id="experience" class="section timeline-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-eyebrow">Experience</p>
+            <h2>Delivering value across startups and enterprise teams.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-year">2023 — Present</span>
+              <div class="timeline-content">
+                <h3>Lead Software Engineer · NovaLabs</h3>
+                <p>
+                  Driving architecture decisions, reviewing code, and enabling a
+                  culture of experimentation while launching a multi-tenant SaaS
+                  platform.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-year">2020 — 2023</span>
+              <div class="timeline-content">
+                <h3>Senior Full-Stack Developer · Brightside</h3>
+                <p>
+                  Led the migration to a micro-frontend ecosystem, improved page
+                  performance by 35%, and introduced automated accessibility
+                  checks.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-year">2018 — 2020</span>
+              <div class="timeline-content">
+                <h3>Software Engineer · Freelance</h3>
+                <p>
+                  Delivered web products for agencies and entrepreneurs — from
+                  design systems to marketing sites and workflow automation
+                  tools.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONIALS ===== -->
+      <section id="testimonials" class="section container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Testimonials</p>
+          <h2>What partners and collaborators say.</h2>
+        </div>
+        <div class="grid testimonials-grid">
+          <figure class="testimonial">
+            <blockquote>
+              “Victor quickly understood our product vision and built a robust
+              architecture that our in-house team could confidently own.”
+            </blockquote>
+            <figcaption>
+              <strong>Sarah Johnson</strong> · Product Lead, NovaLabs
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “His collaborative spirit and technical leadership helped us ship
+              our marketplace MVP in record time.”
+            </blockquote>
+            <figcaption>
+              <strong>Tosin Adeyemi</strong> · CTO, Brightside
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “From kickoff to launch, Victor’s communication kept stakeholders
+              aligned and customers delighted.”
+            </blockquote>
+            <figcaption>
+              <strong>David Chen</strong> · Founder, Atlas Commerce
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== GALLERY ===== -->
+      <section class="section container photo-gallery">
+        <div class="section-heading">
+          <p class="section-eyebrow">Behind the Scenes</p>
+          <h2>Snapshots from the journey.</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="images/office1.webp" alt="Workspace setup" loading="lazy" />
+          <img src="images/code-desk.webp" alt="Code desk" loading="lazy" />
+          <img src="images/project1.webp" alt="Project mockup" loading="lazy" />
+          <img
+            src="images/overview.webp"
+            alt="Team collaboration"
+            loading="lazy"
+          />
+          <img
+            src="images/landscape1.webp"
+            alt="Outdoor inspiration"
+            loading="lazy"
+          />
+          <img
+            src="images/project-mockup.webp"
+            alt="Design review"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="section cta-section">
+        <div class="container cta-content">
+          <h2>Ready to build your next big thing?</h2>
+          <p>
+            I’m currently taking on select freelance opportunities and advisory
+            roles. Let’s create something meaningful together.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn">Start a project</a>
+            <a href="mailto:hello@victoremeka.dev" class="btn-secondary"
+              >hello@victoremeka.dev</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <p>&copy; 2025 Victor Emeka. All rights reserved.</p>
+    </footer>
+    <script defer src="js/script.js"></script>
+  </body>
+</html>
